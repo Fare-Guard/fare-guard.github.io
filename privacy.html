@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fare Guard Privacy</title>
+<style>
+  :root { --bg: #f6f7f9; --ink: #14181f; --muted: #5b6472; --line: #e2e6ec; --accent: #12805c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1318; --ink: #e9edf2; --muted: #9aa5b4; --line: #273040; --accent: #3ccf96; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.8rem; margin: 8px 0; }
+  h2 { font-size: 1.15rem; margin: 30px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 1.3em; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="./">← Fare Guard</a></p>
+  <h1>Privacy policy</h1>
+  <p class="muted">Effective November 30, 2026</p>
+
+  <p>Fare Guard is a free Android app that grades ride offers. It has no ads, no accounts, no analytics,
+    and no tracking of any kind. This page explains everything it does with information.</p>
+
+  <h2>What Fare Guard reads</h2>
+  <ul>
+    <li>Using Android's accessibility service, it reads ride offers while the Uber Driver or Lyft Driver app is on screen:
+      the offer's text, and for offers shown as pictures, a screenshot that is read on the phone and then discarded.
+      Screenshots are never saved.</li>
+    <li>It never types, taps, accepts, or declines anything.</li>
+  </ul>
+
+  <h2>What stays on your phone</h2>
+  <ul>
+    <li>Your settings: pay targets, car and cost details, ZIP code, and preferences.</li>
+    <li>A log of offers it graded and a technical log, kept in the app's own storage so you can review them.</li>
+  </ul>
+  <p>None of this is sent anywhere. Uninstalling the app deletes it.</p>
+
+  <h2>Optional sharing (off unless you turn it on)</h2>
+  <p>You can choose to share offer cards to help Fare Guard read new layouts. Before anything is sent, every word that is not
+    standard offer vocabulary (like "min", "mi", "pickup", "UberX") is replaced with [?], so rider names, streets and
+    places are removed. Long number runs such as ZIP codes and phone numbers are also removed.
+    What is sent: the cleaned card text, the numbers read from it (fare, minutes, miles), which driver app it came from,
+    and the Fare Guard and rules version.</p>
+  <p>Never sent: your location, device or account identifiers, timestamps, your logs, or anything outside the card.
+    Shared cards go through a small Cloudflare server, which double-checks the cleaning and rejects anything that fails,
+    and are stored in a private GitHub repository. The server does not record IP addresses or request headers.
+    Turning sharing off deletes anything still waiting to be sent.</p>
+
+  <h2>Links</h2>
+  <p>The Discord and Patreon links open those websites in your browser; their own privacy policies apply there.</p>
+
+  <h2>Children</h2>
+  <p>Fare Guard is meant for adult rideshare drivers and is not directed at children.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.
+    Questions: email <a href="mailto:fareguarddev@gmail.com">fareguarddev@gmail.com</a> or ask in the <a href="https://discord.gg/NQBMtF7RyR">Fare Guard Discord</a>.</p>
+</main>
+</body>
+</html>

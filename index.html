@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fare Guard (beta)</title>
+<meta name="description" content="Free Android app that grades Uber and Lyft ride offers against your own pay targets and car costs. No ads, no tracking.">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #14181f; --muted: #5b6472;
+    --line: #e2e6ec; --accent: #12805c; --accent-ink: #ffffff; --warn: #8a5a00; --warn-bg: #fff6e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1318; --card: #171c23; --ink: #e9edf2; --muted: #9aa5b4;
+      --line: #273040; --accent: #3ccf96; --accent-ink: #06130d; --warn: #ffcf70; --warn-bg: #2a2212; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 2rem; margin: 8px 0 4px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.25rem; margin: 36px 0 10px; }
+  p { margin: 0 0 12px; }
+  .tag { display: inline-block; font-size: .8rem; font-weight: 600; letter-spacing: .06em;
+    text-transform: uppercase; color: var(--accent); }
+  .lead { color: var(--muted); font-size: 1.08rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin: 16px 0; }
+  .btn { display: block; text-align: center; background: var(--accent); color: var(--accent-ink);
+    font-weight: 700; font-size: 1.1rem; padding: 16px; border-radius: 12px; text-decoration: none; }
+  .meta { color: var(--muted); font-size: .88rem; margin-top: 10px; word-break: break-all; }
+  .note { background: var(--warn-bg); color: var(--warn); border-radius: 12px; padding: 12px 14px; font-size: .95rem; }
+  ol, ul { padding-left: 1.3em; margin: 0 0 12px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: .88rem; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">Beta · free · Android</span>
+  <h1>Fare Guard</h1>
+  <p class="lead">When an Uber or Lyft offer pops up, Fare Guard shows a quick Pass or Fail
+    based on <em>your</em> hourly and per-mile targets and what your car really costs to run.</p>
+
+  <div class="card">
+    <a class="btn" id="dl" href="https://github.com/Tyhea/fareguard-app/releases/latest/download/FareGuard.apk">Download Fare Guard</a>
+    <div class="meta" id="ver">Latest beta for Android 8 or newer (Android 11+ recommended).</div>
+  </div>
+
+  <ul>
+    <li><strong>Read-only.</strong> It reads the offer on your screen. It never taps, accepts, or declines anything for you.</li>
+    <li><strong>Private.</strong> No ads, no account, no tracking. Your trips stay on your phone.</li>
+    <li><strong>Free.</strong> Supported only by optional donations.</li>
+    <li>Works with the <strong>Uber Driver</strong> and <strong>Lyft Driver</strong> apps, in the US.</li>
+  </ul>
+
+  <h2>Install (about 3 minutes)</h2>
+  <ol>
+    <li>Tap <strong>Download Fare Guard</strong> above on your phone.</li>
+    <li>Open the downloaded file. If Android asks, allow your browser to <strong>install unknown apps</strong>.</li>
+    <li>If Play Protect warns about an unrecognized app, tap <strong>More details → Install anyway</strong>.
+      (It warns because the beta isn't on the Play Store yet.)</li>
+    <li>Open Fare Guard and follow the setup screen. It walks you through each step.</li>
+  </ol>
+  <div class="note">
+    <strong>"Restricted setting" message?</strong> Android blocks the screen-reading switch for apps installed outside the Play Store
+    until you allow it: go to <strong>Settings → Apps → Fare Guard</strong>, tap <strong>⋮</strong> (top right),
+    choose <strong>Allow restricted settings</strong>, then turn Fare Guard on again.
+  </div>
+
+  <h2>Why it needs the accessibility permission</h2>
+  <p>Fare Guard uses Android's accessibility service only while the Uber Driver or Lyft Driver app is on screen:
+    it reads the text of the ride offer, and for offers shown as pictures it takes a screenshot that is read on your phone
+    and then thrown away, never saved. It never types or taps anything.</p>
+  <p>Nothing it reads leaves your phone. The one exception is optional and <strong>off by default</strong>:
+    you can choose to share offer cards to help improve reading. Those are stripped of every name and place
+    before they are sent, so only words like "min" and "mi" and the numbers remain.</p>
+
+  <h2>Updating</h2>
+  <p>Download again from this page and install over the top. Your settings and car costs are kept.
+    New betas are announced in the Discord.</p>
+
+  <h2>Feedback and bugs</h2>
+  <p>Tell us what it got wrong (and right) in the <a href="https://discord.gg/NQBMtF7RyR">Fare Guard Discord</a>.
+    A screenshot of the offer and the grade helps most. Please cover up rider names first.</p>
+
+  <h2>Beta notes</h2>
+  <ul>
+    <li>Grades are advice. You always decide.</li>
+    <li>Some Uber offer cards are pictures, not text. Those take a second or two longer to grade.</li>
+    <li>English, US only for now.</li>
+  </ul>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a> ·
+    <a href="https://www.patreon.com/c/FareGuard">Support on Patreon</a> ·
+    <a href="https://discord.gg/NQBMtF7RyR">Discord</a>
+    <p style="margin-top:10px">Fare Guard is an independent project and is not affiliated with Uber or Lyft.</p>
+  </footer>
+</main>
+<script>
+  // Show the current version and checksum from version.json (same site).
+  fetch('version.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (v) {
+      if (!v) return;
+      document.getElementById('ver').textContent =
+        'Version ' + v.versionName + ' · released ' + v.date +
+        ' · Android 8 or newer (11+ recommended) · SHA-256 ' + v.sha256;
+    })
+    .catch(function () {});
+</script>
+</body>
+</html>

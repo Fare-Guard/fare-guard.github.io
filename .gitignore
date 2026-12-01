@@ -1,0 +1,3 @@
+# App files ship as GitHub release assets, never as commits.
+releases/
+*.apk
