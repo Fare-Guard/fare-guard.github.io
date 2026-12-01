@@ -25,7 +25,7 @@ Copy-Item "$apk.sha256" (Join-Path $tmp 'FareGuard.apk.sha256') -Force
 # Pages first (a release needs a commit to tag), then the release.
 # Commits are authored as "Fare Guard" with a GitHub noreply address
 # (repo-local git config) so no personal name or email goes public.
-git add index.html privacy.html version.json README.md .gitignore publish.ps1
+git add index.html privacy.html version.json README.md .gitignore publish.ps1 logo.png apple-touch-icon.png favicon-64.png
 git commit -m "Release $ver"
 git push -u origin main
 if ($LASTEXITCODE -ne 0) { throw 'git push failed' }

@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fare Guard (beta)</title>
 <meta name="description" content="Free Android app that grades Uber and Lyft ride offers against your own pay targets and car costs. No ads, no tracking.">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#7C23CB">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fare Guard">
+<meta property="og:title" content="Fare Guard (beta): Pass or Fail on every Uber and Lyft offer">
+<meta property="og:description" content="Free Android app for rideshare drivers. Grades each offer against your own pay targets and car costs. No ads, no tracking.">
+<meta property="og:url" content="https://fare-guard.github.io/">
+<meta property="og:image" content="https://fare-guard.github.io/logo.png">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="480">
+<meta name="twitter:card" content="summary">
 <style>
   :root {
     --bg: #f6f7f9; --card: #ffffff; --ink: #14181f; --muted: #5b6472;
@@ -32,13 +44,22 @@
   ol, ul { padding-left: 1.3em; margin: 0 0 12px; }
   li { margin: 6px 0; }
   a { color: var(--accent); }
+  .brand { display: flex; align-items: center; gap: 16px; margin: 4px 0 10px; }
+  .brand img { width: 76px; height: 76px; border-radius: 20px; flex: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .18); }
+  .brand h1 { margin: 2px 0 0; }
   footer { color: var(--muted); font-size: .88rem; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
 </style>
 </head>
 <body>
 <main>
-  <span class="tag">Beta · free · Android</span>
-  <h1>Fare Guard</h1>
+  <div class="brand">
+    <img src="logo.png" alt="Fare Guard logo" width="76" height="76">
+    <div>
+      <span class="tag">Beta · free · Android</span>
+      <h1>Fare Guard</h1>
+    </div>
+  </div>
   <p class="lead">When an Uber or Lyft offer pops up, Fare Guard shows a quick Pass or Fail
     based on <em>your</em> hourly and per-mile targets and what your car really costs to run.</p>
 
