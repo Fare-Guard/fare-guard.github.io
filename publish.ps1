@@ -1,11 +1,11 @@
 # PUBLISH a staged Fare Guard release (run AFTER offer-reader-app\android\release.ps1).
 #   powershell -ExecutionPolicy Bypass -File C:\Users\tyhea\fareguard-app\publish.ps1
-# 1. creates GitHub release v<ver> on Tyhea/fareguard-app with the app attached
+# 1. creates GitHub release v<ver> on Fare-Guard/fare-guard.github.io with the app attached
 #    as FareGuard.apk (so the page's ".../releases/latest/download/FareGuard.apk"
 #    link always gets the newest) plus its SHA-256 file
 # 2. commits and pushes the page files (index, privacy, version.json)
 # This makes the release PUBLIC. APK files themselves are never committed.
-param([string]$Repo = 'Tyhea/fareguard-app')
+param([string]$Repo = 'Fare-Guard/fare-guard.github.io')
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 $gh = 'C:\Program Files\GitHub CLI\gh.exe'
@@ -30,8 +30,8 @@ git commit -m "Release $ver"
 git push -u origin main
 if ($LASTEXITCODE -ne 0) { throw 'git push failed' }
 
-$notes = "Fare Guard $ver (beta).`n`nInstall or update: open https://tyhea.github.io/fareguard-app/ on your phone.`n`nSHA-256 of FareGuard.apk: $sha"
+$notes = "Fare Guard $ver (beta).`n`nInstall or update: open https://fare-guard.github.io/ on your phone.`n`nSHA-256 of FareGuard.apk: $sha"
 & $gh release create "v$ver" --repo $Repo --target main --title "Fare Guard $ver (beta)" --notes $notes `
   (Join-Path $tmp 'FareGuard.apk') (Join-Path $tmp 'FareGuard.apk.sha256')
 if ($LASTEXITCODE -ne 0) { throw 'gh release create failed' }
-Write-Output "PUBLISHED v$ver - https://tyhea.github.io/fareguard-app/"
+Write-Output "PUBLISHED v$ver - https://fare-guard.github.io/"
