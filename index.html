@@ -52,6 +52,8 @@
     <li><strong>Private.</strong> No ads, no account, no tracking. Your trips stay on your phone.</li>
     <li><strong>Free.</strong> Supported only by optional donations.</li>
     <li>Works with the <strong>Uber Driver</strong> and <strong>Lyft Driver</strong> apps, in the US.</li>
+    <li><strong>Runs in the background.</strong> Once it's set up you never need to open it. Drive as usual and the card
+      pops up on each offer, even when the offer appears on top of another app like Maps.</li>
   </ul>
 
   <h2>Install (about 3 minutes)</h2>
@@ -60,7 +62,8 @@
     <li>Open the downloaded file. If Android asks, allow your browser to <strong>install unknown apps</strong>.</li>
     <li>If Play Protect warns about an unrecognized app, tap <strong>More details → Install anyway</strong>.
       (It warns because the beta isn't on the Play Store yet.)</li>
-    <li>Open Fare Guard and follow the setup screen. It walks you through each step.</li>
+    <li>Open Fare Guard and follow the setup screen. It walks you through each step.
+      When it says <strong>Fare Guard is on</strong>, you can close it. It keeps working in the background.</li>
   </ol>
   <div class="note">
     <strong>"Restricted setting" message?</strong> Android blocks the screen-reading switch for apps installed outside the Play Store
@@ -69,8 +72,9 @@
   </div>
 
   <h2>Why it needs the accessibility permission</h2>
-  <p>Fare Guard uses Android's accessibility service only while the Uber Driver or Lyft Driver app is on screen:
-    it reads the text of the ride offer, and for offers shown as pictures it takes a screenshot that is read on your phone
+  <p>Fare Guard runs in the background, but it only reads the Uber Driver and Lyft Driver apps, and only when
+    one of them is showing something on your screen (including an offer that pops up over another app).
+    Everything else on your phone is ignored. It reads the text of the ride offer, and for offers shown as pictures it takes a screenshot that is read on your phone
     and then thrown away, never saved. It never types or taps anything.</p>
   <p>Nothing it reads leaves your phone. The one exception is optional and <strong>off by default</strong>:
     you can choose to share offer cards to help improve reading. Those are stripped of every name and place

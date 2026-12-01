@@ -32,7 +32,9 @@
 
   <h2>What Fare Guard reads</h2>
   <ul>
-    <li>Using Android's accessibility service, it reads ride offers while the Uber Driver or Lyft Driver app is on screen:
+    <li>Using Android's accessibility service, it runs in the background and reads ride offers from the Uber Driver and
+      Lyft Driver apps only, when one of them is showing on screen (including an offer that pops up over another app).
+      It ignores every other app. What it reads:
       the offer's text, and for offers shown as pictures, a screenshot that is read on the phone and then discarded.
       Screenshots are never saved.</li>
     <li>It never types, taps, accepts, or declines anything.</li>
