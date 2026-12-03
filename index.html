@@ -39,7 +39,7 @@
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin: 16px 0; }
   .btn { display: block; text-align: center; background: var(--accent); color: var(--accent-ink);
     font-weight: 700; font-size: 1.1rem; padding: 16px; border-radius: 12px; text-decoration: none; }
-  .meta { color: var(--muted); font-size: .88rem; margin-top: 10px; word-break: break-all; }
+  .meta { color: var(--muted); font-size: .88rem; margin-top: 10px; overflow-wrap: anywhere; }
   .note { background: var(--warn-bg); color: var(--warn); border-radius: 12px; padding: 12px 14px; font-size: .95rem; }
   ol, ul { padding-left: 1.3em; margin: 0 0 12px; }
   li { margin: 6px 0; }
@@ -64,9 +64,17 @@
     based on <em>your</em> hourly and per-mile targets and what your car really costs to run.</p>
 
   <div class="card">
-    <a class="btn" id="dl" href="https://github.com/Fare-Guard/fare-guard.github.io/releases/latest/download/FareGuard.apk">Download Fare Guard</a>
-    <div class="meta" id="ver">Latest beta for Android 8 or newer (Android 11+ recommended).</div>
-    <div class="meta" style="text-align:center"><a href="https://github.com/Fare-Guard/fare-guard.github.io/releases/latest">View this release on GitHub</a></div>
+    <h2 style="margin-top:0">Get it from Google Play (recommended)</h2>
+    <p>The beta is a closed test on Google Play. Joining takes two taps. Use the same Google account that's on your phone.</p>
+    <ol>
+      <li><strong>Join the tester group.</strong> Open the link and tap <strong>Join group</strong>.
+        <a class="btn" style="margin:10px 0" href="https://groups.google.com/g/fare-guard">Step 1: Join the tester group</a></li>
+      <li><strong>Become a tester.</strong> Tap <strong>Become a tester</strong>, then the link to install from Google Play.
+        <a class="btn" style="margin:10px 0" href="https://play.google.com/apps/testing/com.fareguard.app">Step 2: Become a tester</a></li>
+    </ol>
+    <p class="meta">If Play says the app isn't available right after you join, wait a few hours and try step 2 again.
+      Updates then come through the Play Store automatically.
+      Please keep Fare Guard installed for at least 14 days. Google needs that before the app can go public.</p>
   </div>
 
   <ul>
@@ -78,12 +86,23 @@
       pops up on each offer, even when the offer appears on top of another app like Maps.</li>
   </ul>
 
-  <h2>Install (about 3 minutes)</h2>
+  <h2>Set up (about 3 minutes)</h2>
+  <p>After installing, open Fare Guard and follow the setup screen. It walks you through each step.
+    When it says <strong>Fare Guard is on</strong>, you can close it. It keeps working in the background.</p>
+
+  <h2>Or download without Google Play</h2>
+  <div class="card">
+    <a class="btn" id="dl" href="https://github.com/Fare-Guard/fare-guard.github.io/releases/latest/download/FareGuard.apk">Download Fare Guard (APK)</a>
+    <div class="meta" id="ver">Latest beta for Android 8 or newer (Android 11+ recommended).</div>
+    <div class="meta" style="text-align:center"><a href="https://github.com/Fare-Guard/fare-guard.github.io/releases/latest">View this release on GitHub</a></div>
+  </div>
+  <p>Only if you'd rather not use Google Play. You won't get automatic updates this way.
+    Don't install both. If you switch to the Play version later, uninstall this one first.</p>
   <ol>
-    <li>Tap <strong>Download Fare Guard</strong> above on your phone.</li>
+    <li>Tap <strong>Download Fare Guard (APK)</strong> above on your phone.</li>
     <li>Open the downloaded file. If Android asks, allow your browser to <strong>install unknown apps</strong>.</li>
     <li>If Play Protect warns about an unrecognized app, tap <strong>More details → Install anyway</strong>.
-      (It warns because the beta isn't on the Play Store yet.)</li>
+      (It warns because this copy didn't come from the Play Store.)</li>
     <li>Open Fare Guard and follow the setup screen. It walks you through each step.
       When it says <strong>Fare Guard is on</strong>, you can close it. It keeps working in the background.</li>
   </ol>
@@ -110,7 +129,8 @@
   </div>
 
   <h2>Updating</h2>
-  <p>Download again from this page and install over the top. Your settings and car costs are kept.
+  <p><strong>Google Play testers:</strong> updates arrive through the Play Store automatically.</p>
+  <p><strong>Downloaded from this page:</strong> download again and install over the top. Your settings and car costs are kept.
     New betas are announced in the Discord.</p>
 
   <h2>Feedback and bugs</h2>
